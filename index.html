@@ -3,68 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Визитка — Беляев Никита</title>
+  <title>Визитка - Беляев Никита</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-card">
-    <header class="hero">
-      <img src="avatar.png" alt="Беляев Никита" class="hero-photo">
-      <div class="hero-text">
-        <span class="hero-badge">Б // Н</span>
+
+  <div class="container">
+    <header class="top">
+      <img src="avatar.png" alt="Фото" class="photo">
+      <div class="top-info">
         <h1>Беляев Никита</h1>
-        <p class="hero-subtitle">Студент группы И12-25-9А • Начинающий веб-разработчик</p>
+        <p>Студент группы И12-25-9А</p>
       </div>
     </header>
 
-    <div class="layout-grid">
-      <aside class="details-column">
-        <h2 class="block-heading">Контакты</h2>
-        <dl class="details-list">
-          <div class="detail-row">
-            <dt>Город и адрес</dt>
-            <dd>Санкт-Петербург,<br>ул. Софьи Ковалевской, д. 16</dd>
-          </div>
-          <div class="detail-row">
-            <dt>Телефон</dt>
-            <dd><a href="tel:+79214821934">+7 (921) 482-19-34</a></dd>
-          </div>
-          <div class="detail-row">
-            <dt>Почта</dt>
-            <dd><a href="mailto:w1ndetik@gmail.com">w1ndetik@gmail.com</a></dd>
-          </div>
-          <div class="detail-row">
-            <dt>GitHub</dt>
-            <dd>
-              <a href="https://github.com/vdvqwrqwrwqrwrq" target="_blank" rel="noopener noreferrer">
-                github.com/vdvqwrqwrwqrwrq
-              </a>
-            </dd>
-          </div>
-        </dl>
+    <div class="content">
+      <aside class="left">
+        <h2>Контакты</h2>
+        <p><b>Адрес:</b><br>Санкт-Петербург,<br>ул. Софьи Ковалевской, 16</p>
+        <p><b>Телефон:</b><br><a href="tel:+79214821934">+7 (921) 482-19-34</a></p>
+        <p><b>Почта:</b><br><a href="mailto:w1ndetik@gmail.com">w1ndetik@gmail.com</a></p>
+        <p><b>GitHub:</b><br><a href="https://github.com/vdvqwrqwrwqrwrq" target="_blank">github.com/vdvqwrqwrwqrwrq</a></p>
       </aside>
 
-      <main class="story-column">
-        <section class="story-block">
-          <h2 class="block-heading">О себе</h2>
-          <p class="bio-paragraph">
-            Учусь на IT-направлении в группе И12-25-9А. Интересуюсь веб-разработкой,
-            созданием аккуратных интерфейсов и настройкой рабочей среды. Осваиваю
-            семантический HTML5, современную CSS-вёрстку и работу с репозиториями в Git.
+      <main class="right">
+        <section class="block">
+          <h2>О себе</h2>
+          <p>
+            Учусь на программиста в группе И12-25-9А. Изучаю вёрстку сайтов на HTML и CSS,
+            работу с Git и GitHub, а также базовую настройку Linux-сервера.
           </p>
         </section>
 
-        <section class="story-block">
-          <h2 class="block-heading">Навыки</h2>
-          <ul class="competency-list">
-            <li>Семантическая структура страниц на HTML5</li>
-            <li>Сетка и позиционирование с помощью Flexbox и CSS Grid</li>
-            <li>Работа в терминале и контроль версий в Git / GitHub</li>
-            <li>Разработка и отладка кода в VS Code и браузерных DevTools</li>
+        <section class="block">
+          <h2>Навыки</h2>
+          <ul>
+            <li>Вёрстка страниц на HTML5 и CSS3</li>
+            <li>Работа с Flexbox и адаптивной сеткой</li>
+            <li>Git, GitHub и терминал (Git Bash / Linux)</li>
+            <li>Редактор кода VS Code</li>
           </ul>
         </section>
       </main>
     </div>
   </div>
+
 </body>
 </html>
